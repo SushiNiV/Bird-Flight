@@ -1,0 +1,20 @@
+:root {
+}
+
+.menu-button {
+    transition-property: -unity-background-image-tint-color;
+    transition-timing-function: ease-in-sine;
+    transition-duration: 0.15s;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.menu-button:hover {
+    -unity-background-image-tint-color: rgb(200, 200, 200);
+}
+
+.menu-button:active {
+    -unity-background-image-tint-color: rgb(200, 200, 200);
+    transition-property: -unity-background-image-tint-color;
+    transition-timing-function: ease-in-sine;
+    transition-duration: 0.15s;
+}
